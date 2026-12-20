@@ -79,3 +79,10 @@ Result check: I tested the workflow on GitHub desktop browser. After editing and
 
 ## AI disclosure
 AI disclosure: I used AI to draft style rules and revision explanations. I reviewed, adjusted, and confirmed all examples to match the requirements of controlled technical language.
+## Guides
+- [Quick start](quick-start.md)
+- [User guide](user-guide.md)
+- [FAQ](faq.md)
+
+Reference: GitHub Hello World tutorial, https://docs.github.com/en/get-started/using-github/hello-world
+I place prerequisites before numbered steps so users know what they need before beginning tasks.
